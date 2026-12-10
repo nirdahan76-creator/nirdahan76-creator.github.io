@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.nirdahan76_creator.yomanki",
+        "sha256_cert_fingerprints": ["4A:CD:EA:EE:57:60:96:75:14:60:97:93:CC:CF:13:1C:BF:54:48:1E:67:5D:27:33:13:BF:91:91:5C:CE:39:FA"]
+      }
+    }]
