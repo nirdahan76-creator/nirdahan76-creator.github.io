@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.nirdahan76_creator.yomanki",
-        "sha256_cert_fingerprints": ["4A:CD:EA:EE:57:60:96:75:14:60:97:93:CC:CF:13:1C:BF:54:48:1E:67:5D:27:33:13:BF:91:91:5C:CE:39:FA"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nirdahan76_creator.yomanki",
+    "sha256_cert_fingerprints": [
+      "02:F5:17:C7:BD:0B:E5:7A:4E:80:17:9F:59:DB:85:C1:53:85:4A:AA:79:E8:1E:11:FD:85:6A:50:AE:9E:56:D4",
+      "4A:CD:EA:EE:57:60:96:75:14:60:97:93:CC:CF:13:1C:BF:54:48:1E:67:5D:27:33:13:BF:91:91:5C:CE:39:FA"
+    ]
+  }
+}]
